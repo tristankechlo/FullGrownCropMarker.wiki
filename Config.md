@@ -15,7 +15,8 @@ You can check if the config has a valid json-syntax with [this website](https://
 The options defined here are applied to all crops that are not defined in the Overrides section.
 
 ### Overrides
-Allows to define special options only related to a single crop.
+Allows to define special options only related to a single crop.  
+Possible keys for the overrides can be found [here](https://github.com/tristankechlo/FullGrownCropMarker/wiki/Known-IDs)
 
 ## Config Values
 All values of the config are objects that define how the marker looks ingame.  
