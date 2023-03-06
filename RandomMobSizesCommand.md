@@ -5,7 +5,7 @@ this mod currently adds the following commands:
 - `/crop_marker config`
     - `/crop_marker config reload` - Reloads the config
     - `/crop_marker config reset` - Resets the config to the default values
-    - `/crop_marker config show` - Displays a clickable link to the config file (only works in SinglePlayer)
+    - `/crop_marker config show` - Displays a clickable link to the config file
 - `/crop_marker github` - Displays the link to the github repository
 - `/crop_marker issue` - Displays the link to the github issue tracker
 - `/crop_marker wiki` - Displays the link to the github wiki
