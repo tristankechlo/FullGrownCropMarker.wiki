@@ -12,4 +12,7 @@ The following ID's can be used in the config file to configure the marker option
 
 ## Modded
 
-Currently supported are all crops that extend `net.minecraft.block.CropsBlock`.
+Currently supported are all crops that extend 
+ - `net.minecraft.block.CropsBlock` for Minecraft 1.19.3
+ - `net.minecraft.world.level.block.CropsBlock` for Minecraft 1.18.2 and 1.19-1.19.2
+
