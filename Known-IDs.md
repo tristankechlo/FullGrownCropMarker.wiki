@@ -9,6 +9,9 @@ The following ID's can be used in the config file to configure the marker option
 - `minecraft:potatoes` => `minecraft:block/potatoes_stage3`
 - `minecraft:beetroots` => `minecraft:block/beetroots_stage3`
 - `minecraft:nether_wart` => `minecraft:block/nether_wart_stage2`
+- `minecraft:sweet_berry_bush`
+    - stage 2 (some berries) => `minecraft:block/sweet_berry_bush_stage2`
+    - stage 3 (fully mature) => `minecraft:block/sweet_berry_bush_stage3`
 
 ## Modded
 
